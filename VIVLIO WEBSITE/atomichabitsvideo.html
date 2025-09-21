@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Atomic Habits — Video Summary | VIVLIO</title>
+  <style>
+    :root{
+      --bg:#f7f8fb;
+      --card:#fff;
+      --accent:#ff9800;
+      --muted:#6b7280;
+      --max-width:1100px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background:var(--bg);
+      color:#111827;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+    }
+
+    header{
+      background:#0b1220;
+      color:white;
+      padding:18px 20px;
+      display:flex;
+      align-items:center;
+      gap:20px;
+      justify-content:space-between;
+    }
+    header .brand{font-weight:700; letter-spacing:1px}
+    header nav a{color:rgba(255,255,255,0.85); text-decoration:none; margin-left:16px; font-weight:600; font-size:14px}
+    header nav a:hover{opacity:0.9}
+
+    main{max-width:var(--max-width); margin:28px auto; padding:0 20px;}
+
+    .grid{
+      display:grid;
+      grid-template-columns: 1fr 380px;
+      gap:24px;
+    }
+
+    /* Video card */
+    .video-card{
+      background:var(--card);
+      border-radius:10px;
+      padding:18px;
+      box-shadow:0 6px 18px rgba(15,23,42,0.06);
+    }
+
+    .video-frame{
+      position:relative;
+      background:#000;
+      border-radius:8px;
+      overflow:hidden;
+    }
+
+    /* Responsive video */
+    .video-frame video,
+    .video-frame iframe{
+      width:100%;
+      height:420px;
+      display:block;
+      background:#000;
+    }
+
+    @media (max-width:900px){
+      .grid{grid-template-columns:1fr; }
+      .video-frame video,
+      .video-frame iframe{ height:260px; }
+    }
+
+    .meta{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      margin-top:12px;
+      gap:12px;
+    }
+    .meta h1{font-size:20px;margin:0}
+    .meta .badge{background:var(--accent); color:#fff; padding:6px 10px; border-radius:999px; font-weight:700; font-size:13px}
+
+    .controls{
+      display:flex;
+      gap:10px;
+      margin-top:12px;
+      align-items:center;
+      flex-wrap:wrap;
+    }
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      padding:8px 12px;
+      border-radius:8px;
+      border:0;
+      cursor:pointer;
+      font-weight:600;
+      color:#fff;
+      background:var(--accent);
+      text-decoration:none;
+    }
+    .btn.secondary{
+      background:#111827;
+      color:#fff;
+    }
+    .muted{color:var(--muted); font-size:14px}
+
+    /* Sidebar */
+    .sidebar{
+      position:relative;
+    }
+    .card{
+      background:var(--card);
+      border-radius:10px;
+      padding:16px;
+      box-shadow:0 6px 18px rgba(15,23,42,0.06);
+      margin-bottom:18px;
+    }
+    .card h3{margin:0 0 8px 0; font-size:16px}
+    .chapters{list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:8px}
+    .chapters button{
+      text-align:left;
+      background:transparent;
+      border:1px solid #e6e9ee;
+      padding:10px;
+      border-radius:8px;
+      cursor:pointer;
+      font-weight:600;
+      color:#111827;
+    }
+    .chapters button:hover{background:#fbf8f5}
+
+    .takeaways{display:grid; gap:10px; margin-top:8px}
+    .takeaway{background:#fff7ed; border-left:4px solid #ffb04d; padding:10px; border-radius:6px; font-weight:600; color:#8b5e00}
+
+    /* Transcript */
+    .transcript{white-space:pre-wrap; font-size:14px; line-height:1.6; color:#374151}
+    .download{
+      display:inline-block;
+      margin-top:10px;
+      text-decoration:none;
+      color:var(--accent);
+      font-weight:700;
+      border-bottom:2px dashed rgba(0,0,0,0.06);
+    }
+
+    footer{max-width:var(--max-width); margin:28px auto; text-align:center; color:var(--muted); font-size:13px; padding:20px}
+  </style>
+</head>
+<body>
+
+
+  <main>
+    <div class="grid" role="main">
+      <!-- Left: Video + summary -->
+      <section class="video-card" aria-labelledby="page-title">
+        <div class="video-frame" id="videoContainer">
+          <!-- 1) HTML5 video player (preferred for seeking with JS). Replace src with your actual MP4/WebM path. -->
+          <video id="summaryVideo" controls preload="metadata" poster="" crossorigin="anonymous">
+            <source src="nature.mp4.mp4" type="video/mp4">
+          </video>
+
+          <!-- 2) If you prefer to use YouTube, comment the <video> above and uncomment the iframe below and replace YOUTUBE_ID -->
+          <!--
+          <iframe
+            id="ytplayer"
+            width="100%"
+            height="420"
+            src="https://www.youtube.com/embed/YOUTUBE_ID?rel=0&modestbranding=1"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+          </iframe>
+          -->
+        </div>
+
+        <div class="meta" style="margin-top:12px;">
+          <div>
+            <h1 id="page-title">Atomic Habits — 10min Video Summary</h1>
+            <div class="muted">By James Clear • Narrated summary • 10:12</div>
+          </div>
+          <div>
+            <span class="badge">Popular</span>
+          </div>
+        </div>
+
+        <div class="controls">
+          <button class="btn" id="playPauseBtn" aria-pressed="false">▶ Play / Pause</button>
+          <button class="btn secondary" id="speedBtn">1× Speed</button>
+          <a class="btn" id="watchFullBtn" href="#" style="background:#0b74de">Watch Full Book</a>
+          <a class="download" id="downloadSummary" href="#" download="atomic-habits-summary.txt">Download Summary</a>
+        </div>
+
+        <article style="margin-top:16px;">
+          <h2 style="font-size:18px;margin:0 0 8px 0">Summary</h2>
+          <p class="muted" style="margin:0 0 12px 0">
+            This short video breaks down James Clear’s core idea: small habits compounded over time produce massive results.
+            We cover habit stacking, identity change, the 4 laws of behavior change (Make it Obvious, Attractive, Easy, Satisfying),
+            and practical systems for building consistency.
+          </p>
+
+          <section>
+            <h3 style="font-size:16px;margin:0 0 8px 0">Key Takeaways</h3>
+            <div class="takeaways">
+              <div class="takeaway">Focus on systems, not goals — systems get results.</div>
+              <div class="takeaway">Make small changes: 1% better habits compound into big outcomes.</div>
+              <div class="takeaway">Identity-based habits: act like the person you want to become.</div>
+            </div>
+          </section>
+        </article>
+
+        <section style="margin-top:18px;">
+          <h3 style="font-size:16px;margin-bottom:10px">Transcript (click a chapter to jump)</h3>
+          <div class="transcript" id="transcript">
+            <!-- Short excerpt — put full transcript here or load dynamically -->
+            <strong>[00:00] Introduction</strong>
+            <br>Atomic Habits is about the power of tiny changes. In this summary we explain how to create systems and habits that stick...
+            <br><br>
+            <strong>[00:45] The 4 Laws of Behavior Change</strong>
+            <br>1) Make it obvious. 2) Make it attractive. 3) Make it easy. 4) Make it satisfying...
+            <br><br>
+            <strong>[06:00] Identity and Habits</strong>
+            <br>True behavior change is identity change — focus on who you wish to become, not what you want to achieve...
+            <br><br>
+            <em>Full transcript available for premium members.</em>
+          </div>
+        </section>
+      </section>
+
+      <!-- Right: Sidebar with chapters and related videos -->
+      <aside class="sidebar" aria-label="Sidebar">
+        <div class="card" aria-labelledby="chaptersTitle">
+          <h3 id="chaptersTitle">Chapters</h3>
+          <ol class="chapters" id="chaptersList">
+            <!-- Buttons will call JS to seek on the video element -->
+            <li><button data-time="0">00:00 — Intro</button></li>
+            <li><button data-time="45">00:45 — The 4 Laws</button></li>
+            <li><button data-time="180">03:00 — Make it Obvious</button></li>
+            <li><button data-time="300">05:00 — Make it Attractive</button></li>
+            <li><button data-time="360">06:00 — Identity & Habits</button></li>
+            <li><button data-time="540">09:00 — Final Tips</button></li>
+          </ol>
+        </div>
+
+        <div class="card" aria-labelledby="relatedTitle">
+          <h3 id="relatedTitle">Related Summaries</h3>
+          <ul style="padding-left:16px; margin:0; color:var(--muted);">
+            <li style="margin-bottom:8px"><a href="#" style="text-decoration:none;color:inherit;font-weight:700">The Power of Habit — Summary</a></li>
+            <li style="margin-bottom:8px"><a href="#" style="text-decoration:none;color:inherit;font-weight:700">Mini Habits — Summary</a></li>
+            <li><a href="#" style="text-decoration:none;color:inherit;font-weight:700">Essentialism — Summary</a></li>
+          </ul>
+        </div>
+
+        <div class="card" aria-labelledby="ctaTitle">
+          <h3 id="ctaTitle">Upgrade for Full Access</h3>
+          <p style="margin:0 0 10px 0; color:var(--muted); font-size:14px">Get full transcripts, extended lessons, and downloadable notes.</p>
+          <a href="#" class="btn" style="width:100%; justify-content:center">Upgrade Now</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer>
+    © 2025 VIVLIO — Video summaries & practical takeaways
+  </footer>
+
+  <script>
+    // Basic interactivity for the HTML5 video player
+    (function(){
+      const video = document.getElementById('summaryVideo');
+      const playPauseBtn = document.getElementById('playPauseBtn');
+      const speedBtn = document.getElementById('speedBtn');
+      const chaptersList = document.getElementById('chaptersList');
+
+      // Play/pause toggle
+      playPauseBtn.addEventListener('click', () => {
+        if (!video) return;
+        if (video.paused) {
+          video.play();
+          playPauseBtn.textContent = '⏸ Pause';
+          playPauseBtn.setAttribute('aria-pressed','true');
+        } else {
+          video.pause();
+          playPauseBtn.textContent = '▶ Play / Pause';
+          playPauseBtn.setAttribute('aria-pressed','false');
+        }
+      });
+
+      // Speed toggle (1x, 1.5x, 2x)
+      const speeds = [1, 1.5, 2];
+      let speedIdx = 0;
+      speedBtn.addEventListener('click', () => {
+        if (!video) return;
+        speedIdx = (speedIdx + 1) % speeds.length;
+        video.playbackRate = speeds[speedIdx];
+        speedBtn.textContent = speeds[speedIdx] + '× Speed';
+      });
+
+      // Chapter seeking
+      chaptersList.addEventListener('click', (e) => {
+        const btn = e.target.closest('button[data-time]');
+        if (!btn || !video) return;
+        const seconds = Number(btn.getAttribute('data-time'));
+        // If the video is an HTML5 element we can set currentTime
+        try {
+          video.currentTime = seconds;
+          video.play();
+          playPauseBtn.textContent = '⏸ Pause';
+        } catch (err) {
+          // If using iframe (YouTube) seeking would require postMessage API
+          alert('Seeking is available if using the built-in player. For YouTube use the YouTube API.');
+        }
+      });
+
+      // Auto update play/pause button on ended/paused events
+      if (video) {
+        video.addEventListener('pause', () => {
+          playPauseBtn.textContent = '▶ Play / Pause';
+          playPauseBtn.setAttribute('aria-pressed','false');
+        });
+        video.addEventListener('play', () => {
+          playPauseBtn.textContent = '⏸ Pause';
+          playPauseBtn.setAttribute('aria-pressed','true');
+        });
+      }
+
+      // Download summary file: creates a small text file on the fly
+      document.getElementById('downloadSummary').addEventListener('click', function(evt){
+        evt.preventDefault();
+        const summaryText = [
+          'Atomic Habits — Video Summary',
+          '',
+          'Key takeaways:',
+          '- Focus on systems, not goals.',
+          '- Small improvements compound over time.',
+          '- Identity change drives long-term habits.',
+          '',
+          'Practical tips:',
+          '1) Habit stack: attach a new habit to an existing routine.',
+          '2) Reduce friction: make good habits easier.',
+          '3) Track progress and celebrate small wins.'
+        ].join('\\n');
+
+        const blob = new Blob([summaryText], {type: 'text/plain;charset=utf-8'});
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'atomic-habits-summary.txt';
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        URL.revokeObjectURL(url);
+      });
+    })();
+  </script>
+</body>
+</html>

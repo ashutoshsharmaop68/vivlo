@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VIVLIO</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #fff;
+      color: #333;
+    }
+
+    /* Header section */
+    .hero {
+      background: url(https://collegeinfogeek.com/wp-content/uploads/2018/11/Essential-Books.jpg) no-repeat center center/cover;
+      height: 300px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      position: relative;
+      text-align: center;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.5);
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      z-index: 1;
+      margin: 0;
+    }
+
+    .nav {
+      position: absolute;
+      top: 20px;
+      right: 40px;
+      display: flex;
+      gap: 20px;
+      z-index: 1;
+    }
+
+    .nav a {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      position: relative;
+    }
+
+    .nav a.active::after {
+      content: "";
+      position: absolute;
+      bottom: -5px;
+      left: 0;
+      width: 100%;
+      height: 3px;
+      background: orange;
+    }
+
+    /* Main content */
+    .content {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+      font-size: 18px;
+      line-height: 1.6;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header Section -->
+  <div class="hero">
+    <div class="nav">
+      <a href="#" class="active">Home</a>
+      <a href="SIGNINPAGE.HTML">Sign Up</a>
+      <a href="BOOKSVIDEOPAGE.HTML">Books videos</a>
+      <a href="ABOUTUS.HTML">About Us</a>
+    </div>
+    <h1>VIVLIO</h1>
+  </div>
+
+  <!-- Content Section -->
+  <div class="content">
+    <p>
+      Unlock the world of books in a whole new way! Our platform offers engaging video summaries,
+      expert insights, and practical tips to help you better understand and appreciate the books you love.
+      Whether you're looking to dive into a classic novel, explore the latest bestsellers, or improve your reading skills,
+      we've got you covered.
+    </p>
+  </div>
+
+</body>
+</html>

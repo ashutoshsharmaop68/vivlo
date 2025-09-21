@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - VIVLIO</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+      color: #333;
+    }
+
+    header {
+      background: #111;
+      color: #fff;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 28px;
+      letter-spacing: 2px;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #ff9800;
+    }
+
+    .hero {
+      background: url('https://images.unsplash.com/photo-1524995997946-a1c2e315a42f') no-repeat center center/cover;
+      height: 280px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.6);
+    }
+
+    .hero h2 {
+      position: relative;
+      color: #fff;
+      font-size: 42px;
+      z-index: 1;
+      text-align: center;
+    }
+
+    .about {
+      max-width: 900px;
+      margin: 50px auto;
+      padding: 0 20px;
+      text-align: center;
+    }
+
+    .about h3 {
+      font-size: 26px;
+      margin-bottom: 20px;
+      color: #222;
+    }
+
+    .about p {
+      font-size: 18px;
+      line-height: 1.7;
+      margin-bottom: 20px;
+    }
+
+    .values {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 40px;
+    }
+
+    .value-box {
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .value-box h4 {
+      margin-bottom: 10px;
+      font-size: 20px;
+      color: #ff9800;
+    }
+
+    footer {
+      background: #111;
+      color: #ccc;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+      font-size: 14px;
+    }
+
+    footer a {
+      color: #ff9800;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>VIVLIO</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="signup.html">Sign Up</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>About Us</h2>
+  </section>
+
+  <section class="about">
+    <h3>Who We Are</h3>
+    <p>
+      At <strong>VIVLIO</strong>, we believe books have the power to change lives — 
+      but we also know that time is limited. That’s why we bring you engaging, easy-to-follow 
+      <strong>video summaries</strong> of the world’s most impactful books.  
+    </p>
+    <p>
+      Our mission is simple: to make knowledge more accessible, enjoyable, and practical.  
+      Whether you want to dive into timeless classics, catch up on modern bestsellers, 
+      or sharpen your personal and professional skills, VIVLIO is your trusted companion.  
+    </p>
+
+    <div class="values">
+      <div class="value-box">
+        <h4>📚 Learn Faster</h4>
+        <p>Summaries that deliver the key insights in minutes, not hours.</p>
+      </div>
+      <div class="value-box">
+        <h4>🎥 Video First</h4>
+        <p>Engaging visuals and narration to make learning immersive.</p>
+      </div>
+      <div class="value-box">
+        <h4>🌍 Global Access</h4>
+        <p>Knowledge for everyone, anytime, anywhere.</p>
+      </div>
+      <div class="value-box">
+        <h4>💡 Practical Insights</h4>
+        <p>Takeaways you can instantly apply in your daily life.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 VIVLIO | 
+    <a href="#">Privacy Policy</a> | 
+    <a href="#">Terms of Service</a>
+  </footer>
+
+</body>
+</html>
